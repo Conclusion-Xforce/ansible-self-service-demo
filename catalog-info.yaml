@@ -1,0 +1,15 @@
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: xforce.ansible_selfservice
+  tags:
+    - ansible
+    - playbook
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: conclusion-xforce/ansible-self-service-demo
+spec:
+  type: playbook-project
+  lifecycle: production
+  owner: user:default/22542291
